@@ -1,0 +1,17 @@
+-- 05_bo_chi_muc.sql - Xóa các chỉ mục ở 04_chi_muc.sql để đo lại "trước tối ưu"
+DROP INDEX IDX_HD_CH_NGAY
+/
+DROP INDEX IDX_HD_THANG_CH
+/
+DROP INDEX IDX_HD_NV
+/
+DROP INDEX IDX_CTHD_SP
+/
+DROP INDEX IDX_NV_CH
+/
+DROP INDEX IDX_SP_DM
+/
+BEGIN
+    DBMS_STATS.GATHER_SCHEMA_STATS(USER);
+END;
+/

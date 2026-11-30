@@ -1,0 +1,22 @@
+{
+  "name": "cafe-chain",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Hệ thống quản lý và phân tích doanh thu chuỗi quán cà phê (Oracle + Node.js)",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "db:init": "node db/setup.js",
+    "db:index": "node db/setup.js --index",
+    "db:drop-index": "node db/setup.js --drop-index",
+    "db:check": "node db/check.js"
+  },
+  "engines": { "node": ">=18" },
+  "dependencies": {
+    "chart.js": "~4.4.0",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.0",
+    "oracledb": "^6.6.0"
+  }
+}
